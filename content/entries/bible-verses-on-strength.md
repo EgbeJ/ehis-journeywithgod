@@ -42,3 +42,7 @@ layout: entry.njk
 32. Isaiah 40:31-"But those who wait on the Lord  shall renew their strength; They shall mount up with wings like eagles, They shall run and not be weary, They shall walk and not faint."
 33. Isaiah 12:2- "Behold, God is my salvation, I will trust and not be afraid; "For Yah, the Lord, is my strength and song; He also has become my Salvation."
 34. Psalm 22:19- "But You, O Lord, do not be far from me; O My Strength, hasten to help me!".
+
+Reference:
+
+New King James Version(NKJV).
