@@ -39,3 +39,6 @@ layout: entry.njk
 29. 2 Corinthians 12:9-10 - "And He said to me, 'My grace is sufficient for you, for My Strength is made perfect in weakness'. Therefore most gladly I will rather boast in my infirmities, that the power of Christ may rest upon me. Therefore I take pleasure in infirmities, in reproaches, in needs, in persecutions, in distresses, for Christ's sake. For when I am weak, then I am strong".
 30. Psalm 46:1 - "God is our refuge and strength, A very present help in trouble".
 31. Mark 12:30 - "And you shall love the Lord your God with all your heart, with all your soul, with all your mind, and with all your strength". This is the first commandment."
+32. Isaiah 40:31-"But those who wait on the Lord  shall renew their strength; They shall mount up with wings like eagles, They shall run and not be weary, They shall walk and not faint."
+33. Isaiah 12:2- "Behold, God is my salvation, I will trust and not be afraid; "For Yah, the Lord, is my strength and song; He also has become my Salvation."
+34. Psalm 22:19- "But You, O Lord, do not be far from me; O My Strength, hasten to help me!".
